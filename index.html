@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Star Catcher Plus — UAS Web Browser Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <span>WEB BROWSER GAME / UAS</span>
+    <h1>Star Catcher <em>Plus</em></h1>
+    <p>Tangkap bintang, hindari meteor, kumpulkan kombo. Satu menit untuk rekor barumu.</p>
+  </header>
+  <section class="hud">
+    <b id="score">Skor 0</b>
+    <span id="best">Rekor 0</span>
+    <span id="combo">Kombo x1</span>
+    <span id="lives">Nyawa 3</span>
+    <span id="time">60 detik</span>
+  </section>
+  <canvas id="game" width="800" height="450" aria-label="Arena game tangkap bintang"></canvas>
+  <nav>
+    <button id="left" aria-label="Gerak kiri">◀ Kiri</button>
+    <button id="start">Mulai permainan</button>
+    <button id="right" aria-label="Gerak kanan">Kanan ▶</button>
+  </nav>
+  <div class="tools">
+    <label>Tingkat <select id="level"><option value="mudah">Mudah</option><option value="normal" selected>Normal</option><option value="sulit">Sulit</option></select></label>
+    <button id="pause" class="small">Jeda (P)</button>
+    <button id="mute" class="small">Suara: nyala (M)</button>
+  </div>
+  <p class="help">Keyboard: ← → atau A / D · Enter: mulai ulang · P/Esc: jeda · M: suara · HP: geser jari di arena atau tahan Kiri / Kanan</p>
+  <p class="help legend">★ +10 × kombo · <span class="g">◆</span> permata +30 · <span class="h">♥</span> nyawa +1 · <span class="m">●</span> meteor −1 nyawa</p>
+  <p id="status" role="status">Siap dimainkan. Tidak membutuhkan koneksi internet.</p>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
